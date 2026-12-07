@@ -1,5 +1,5 @@
 // Посилання на інсталятор: одне місце для обох кнопок.
-const DOWNLOAD_URL = "https://github.com/didukhroman21-web/scanforma-site/releases/download/v0.3.16/ScanForma_Setup_0.3.16.exe";
+const DOWNLOAD_URL = "https://github.com/didukhroman21-web/scanforma-site/releases/download/v0.3.18/ScanForma_Setup_0.3.18.exe";
 if (DOWNLOAD_URL) for (const id of ["dl-hero", "dl-main"]) {
   const a = document.getElementById(id); a.href = DOWNLOAD_URL; a.target = "_blank"; a.rel = "noopener";
 }
