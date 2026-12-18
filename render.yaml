@@ -1,4 +1,4 @@
-# Статичний сайт ScanForma на Render (безкоштовний тариф). index.html уже повний документ, збирати нічого.
+# Статичний сайт FormaDesk на Render (безкоштовний тариф). index.html уже повний документ, збирати нічого.
 services:
   - type: web
     runtime: static
