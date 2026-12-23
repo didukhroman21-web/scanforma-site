@@ -1,41 +1,76 @@
-﻿FormaDesk — умови використання та конфіденційність
-Редакція від 23 листопада 2026 р.
+﻿FormaDesk - Terms of Use and Licence Agreement
+Version of 23 December 2026
 
-Встановлюючи або використовуючи FormaDesk, ви погоджуєтеся з цими умовами. Якщо не погоджуєтеся, не встановлюйте програму.
+These Terms are an agreement between the author of FormaDesk, who publishes it at https://github.com/didukhroman21-web/scanforma-site (the "Author"), and the company, sole trader or other organisation that installs or uses the program (the "Company"). By selecting "I accept the agreement", or by installing or using FormaDesk, you accept these Terms for the Company and confirm that you are authorised to do so. If you do not agree, do not install or use the program.
 
-1. БЕЗКОШТОВНА ЛІЦЕНЗІЯ
-1.1. FormaDesk безкоштовна. Її можна встановлювати на будь-яку кількість комп'ютерів і використовувати як у приватних, так і в службових цілях, зокрема у фірмі.
-1.2. Інсталятор можна поширювати далі лише безкоштовно і без змін. Не можна продавати програму, видавати її за свою, вилучати з неї ці умови чи повідомлення про авторство.
-1.3. Не дозволено змінювати, декомпілювати чи розбирати програму, крім випадків, які прямо дозволяє закон.
-1.4. Усі права на FormaDesk, крім сторонніх компонентів, належать автору.
+The Privacy Policy (PRIVACY.txt) describes how FormaDesk handles data. It is shown during installation and is available in the program under Settings.
 
-2. СТОРОННІ КОМПОНЕНТИ
-2.1. FormaDesk містить відкриті компоненти (Qt/PySide6, Tesseract OCR, Python та інші). Кожен поширюється на умовах своєї ліцензії, і для цих компонентів вона має пріоритет над цими умовами.
-2.2. Перелік компонентів, тексти ліцензій і посилання на вихідні коди лежать у файлі THIRD-PARTY-NOTICES.txt у папці програми, а також на сайті.
+1. WHO MAY USE FORMADESK
+1.1. FormaDesk is intended only for business and professional use, such as preparing employment documents. It is not offered to consumers for private or household use.
+1.2. The program is free of charge. The Company may install it on any number of computers.
 
-3. БЕЗ ГАРАНТІЙ
-3.1. Програма надається «як є», без жодних гарантій, наскільки це дозволяє закон.
-3.2. Розпізнавання тексту може помилятися. Перш ніж друкувати чи подавати документи, перевірте дані.
-3.3. Автор не відповідає за збитки від використання програми чи неможливості її використати, зокрема за втрату даних, наскільки це дозволяє закон. Це обмеження не діє для шкоди, заподіяної умисно або через грубу недбалість, і там, де закон не дозволяє обмежувати відповідальність.
-3.4. Робіть резервні копії: програма має для цього функцію в налаштуваннях.
+2. LICENCE
+2.1. The Author grants the Company a free, non-exclusive, non-transferable licence to install and use FormaDesk under these Terms.
+2.2. The original installer may be shared free of charge and without changes. The program may not be sold, presented as someone else's work, or distributed without these Terms and the copyright and licence notices.
+2.3. The Company may not modify, decompile or reverse engineer the Author's own code, except where mandatory law or a third-party licence listed in section 3 allows it.
+2.4. All rights in FormaDesk, other than rights in third-party components, belong to the Author.
 
-4. ДАНІ ОСІБ, ЯКІ ВИ ОБРОБЛЯЄТЕ
-4.1. FormaDesk обробляє дані з документів (паспорти, карти побиту, довідки), які ви в неї скануєте. Автор програми не отримує цих даних і не має до них доступу.
-4.2. Відповідальність за ці дані несе той, хто їх обробляє: ви або ваша фірма. Ви маєте мати законну підставу на обробку (наприклад, за RODO/GDPR), повідомляти осіб про обробку, обмежувати доступ до комп'ютера і видаляти дані, коли вони більше не потрібні.
+3. THIRD-PARTY COMPONENTS
+3.1. FormaDesk includes open-source components such as Qt/PySide6, Tesseract OCR and Python. Each component is provided under its own licence. For that component, its licence takes precedence over these Terms.
+3.2. Qt and PySide6 are used under the GNU LGPL version 3. The Company may replace these libraries with a compatible modified version, and may reverse engineer the program to debug such modifications.
+3.3. The list of components, licence texts and source code links are in THIRD-PARTY-NOTICES.txt.
 
-5. КОНФІДЕНЦІЙНІСТЬ
-5.1. Програма не збирає і не надсилає автору жодних даних: немає реклами, аналітики, телеметрії чи облікового запису в автора.
-5.2. Усі дані зберігаються на вашому комп'ютері. Локальна база і внутрішні копії сканів зашифровані засобами Windows (DPAPI). Готові файли Word/PDF у вибраній вами папці зберігаються звичайними файлами.
-5.3. Програма звертається до інтернету лише за вашою дією:
-   - оновлення довідників адрес і поштових індексів (Główny Urząd Statystyczny, Ministerstwo Finansów, dane.gov.pl, GUGiK, GeoNames, Укрпошта): передаються лише технічні дані запиту, як під час відкриття сайту (IP-адреса), без даних осіб;
-   - підключення до сервера вашої фірми, якщо ви його налаштували: дані йдуть на цей сервер, а не автору;
-   - відкриття сайтів хмарних сховищ (OneDrive, Google Drive, Dropbox) у вашому браузері: діють правила цих сервісів;
-   - надсилання файлу листом: програма лише відкриває вашу поштову програму з вкладенням, лист надсилаєте ви.
-5.4. Сканери і принтери працюють через драйвери Windows на вашому комп'ютері або в локальній мережі.
+4. PERSONAL DATA AND ROLES UNDER THE GDPR
+4.1. FormaDesk can process passport and residence card data, PESEL numbers, addresses, bank account numbers, student certificates and document scans. The General Data Protection Regulation (EU) 2016/679 (the "GDPR", in Polish "RODO") applies to such data.
+4.2. The Company decides whose data it enters, why, on what legal basis and for how long. For this processing the Company is the controller. If it acts for another organisation, it is that organisation's processor.
+4.3. The Author supplies the program only. The Author does not receive, store or view the data entered in FormaDesk, has no remote access to it, and does not process it on the Company's behalf. In this respect the Author is neither a controller nor a processor.
+4.4. If the Company wants the Author, or anyone else, to access its personal data, for example to repair a database, the Company must first conclude a data processing agreement under Article 28 of the GDPR. These Terms are not such an agreement.
+4.5. Using FormaDesk does not by itself make the Company compliant with the GDPR. It is neither a certificate nor a permission to process personal data.
 
-6. ТОРГОВІ МАРКИ
-Windows і Word — торгові марки Microsoft. Назви виробників сканерів і принтерів належать їхнім власникам і згадуються лише для опису сумісності. FormaDesk не пов'язана з цими компаніями.
+5. WHAT THE COMPANY CONFIRMS AND MUST DO
+By accepting these Terms, the Company confirms that it complies with the GDPR and the national law that applies to it, and undertakes to:
+- have a valid legal basis before entering or scanning a person's data, and enter only the data that it needs;
+- check whether the law allows it to copy and keep a given document, such as a passport, and for how long;
+- inform people about the processing of their data (Articles 13 and 14) and handle their requests, including requests for access, correction and deletion;
+- keep the records of processing, authorisations and data processing agreements that the law requires;
+- carry out a risk assessment and, where required, a data protection impact assessment (Article 35);
+- give access only to authorised people who are bound to confidentiality;
+- protect computers, servers, document folders and backups as described in section 7;
+- delete data when there is no longer a legal basis to keep it, including scans, finished documents and backups;
+- report personal data breaches to the supervisory authority and to the people affected when Articles 33 and 34 require it. In Poland the supervisory authority is the President of the Personal Data Protection Office (UODO).
 
-7. ЗМІНИ І КОНТАКТ
-7.1. Умови можуть змінюватися з новими версіями програми. Чинна редакція — на сайті програми.
-7.2. Питання і повідомлення про помилки: https://github.com/didukhroman21-web/scanforma-site/issues
+6. NO UNLAWFUL DISCLOSURE
+6.1. The Company must not sell, publish or otherwise disclose personal data processed in FormaDesk to anyone who is not entitled to receive it.
+6.2. The Company may disclose data only where the law allows or requires it, for example to a public authority, to a court, or to a processor under a data processing agreement.
+6.3. FormaDesk must not be used to forge documents, to use another person's identity, or for any other unlawful purpose.
+
+7. SECURITY
+7.1. Some data handled by FormaDesk is not encrypted by the program. The Privacy Policy, section 3, explains exactly which data. The Company must read that section before entering personal data.
+7.2. The Company must at least use a separate password-protected Windows account for each person, turn on disk encryption (BitLocker or Windows device encryption), install Windows and FormaDesk updates, and keep backups in an encrypted place with restricted access.
+
+8. CHECKING RESULTS
+Text recognition, address lookup and automatic filling can make mistakes. The Company must check all data and documents before printing, signing or submitting them. FormaDesk and its document templates are not legal, tax or employment advice.
+
+9. NO WARRANTY
+To the extent permitted by law, FormaDesk is provided "as is", without warranties of any kind, including any warranty that it will be free of errors, always available or fit for a particular purpose. The Company is responsible for making regular backups.
+
+10. LIABILITY
+10.1. To the extent permitted by law, the Author is not liable for loss of data, lost profit, business interruption, administrative fines imposed on the Company, or other loss resulting from use of FormaDesk or inability to use it.
+10.2. The Company is responsible for its own processing of personal data. To the extent permitted by law, it will compensate the Author for claims and justified costs caused by the Company's breach of the GDPR, other law or these Terms.
+10.3. Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law, including liability for damage caused intentionally, mandatory product liability, and the rights of the people whose data is processed.
+
+11. ENDING THE LICENCE
+The Company may stop using and uninstall FormaDesk at any time. The licence ends if the Company seriously breaches these Terms. Uninstalling the program does not delete the database, scans, finished documents or backups. The Company must keep or delete them as the law requires.
+
+12. TRADEMARKS
+Windows and Word are trademarks of Microsoft. Other names belong to their owners and are used only to describe compatibility. FormaDesk is not affiliated with these companies.
+
+13. LAW AND LANGUAGE
+13.1. These Terms are governed by Polish law, without affecting mandatory rules that apply regardless of the choice of law.
+13.2. The English version of these Terms is the binding version, unless mandatory law provides otherwise.
+13.3. If one provision is invalid, the other provisions remain in force.
+
+14. CHANGES AND CONTACT
+14.1. A new version of the program may include new Terms. The program asks for acceptance when the version of the Terms changes.
+14.2. Questions and error reports: https://github.com/didukhroman21-web/scanforma-site/issues
+14.3. That page is public. Never post personal data, scans, databases, backups or screenshots showing personal data there.

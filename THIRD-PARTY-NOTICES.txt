@@ -1,12 +1,12 @@
-﻿FormaDesk — сторонні компоненти та їхні ліцензії
+﻿FormaDesk - Third-Party Components and Licences
 ============================================================
-FormaDesk використовує наведені нижче компоненти без змін. Кожен поширюється на умовах своєї ліцензії;
-для цих компонентів їхні ліцензії мають пріоритет над умовами використання FormaDesk.
-Вихідні коди компонентів під GPL/LGPL доступні за посиланнями нижче, а на запит — через
-https://github.com/didukhroman21-web/scanforma-site/issues (протягом 3 років від дати випуску).
-Бібліотеки Qt/PySide6 лежать окремими DLL у папці програми, їх можна замінити сумісною версією.
+FormaDesk uses the components below without changes. Each is provided under its own licence;
+for these components, their licences take precedence over the FormaDesk Terms of Use.
+Source code of the GPL/LGPL components is available from the links below, or on request through
+https://github.com/didukhroman21-web/scanforma-site/issues (for 3 years from the release date).
+The Qt/PySide6 libraries are separate DLL files in the program folder and may be replaced with a compatible version.
 
-ЗВЕДЕНИЙ ПЕРЕЛІК
+SUMMARY LIST
 - Python 3.15.0 — PSF-2.0 — https://www.python.org
 - annotated-doc 0.0.5 — MIT
 - annotated-types 0.8.0 — MIT
@@ -75,13 +75,13 @@ https://github.com/didukhroman21-web/scanforma-site/issues (протягом 3 �
 - mingw-w64 winpthreads [libwinpthread-1.dll] — MIT AND BSD-3-Clause — https://www.mingw-w64.org
 - Zstandard [libzstd.dll] — BSD-3-Clause — https://facebook.github.io/zstd/
 - zlib [zlib1.dll] — Zlib — https://zlib.net
-- Мовні моделі Tesseract (tessdata: eng, osd, ukr, pol) — Apache-2.0 — https://github.com/tesseract-ocr/tessdata
-- Qt 6 (через PySide6) — LGPL-3.0-only — https://download.qt.io/official_releases/qt/
+- Tesseract language models (tessdata: eng, osd, ukr, pol) — Apache-2.0 — https://github.com/tesseract-ocr/tessdata
+- Qt 6 (through PySide6) — LGPL-3.0-only — https://download.qt.io/official_releases/qt/
 - Microsoft Visual C++ Runtime (VCRUNTIME140*.dll) — Microsoft redistributable — https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
 - SQLite — Public domain — https://sqlite.org
-- Поштові індекси GeoNames (завантажуються за кнопкою в налаштуваннях) — CC-BY-4.0 — https://www.geonames.org
+- GeoNames postal codes (downloaded on request in Settings) — CC-BY-4.0 — https://www.geonames.org
 
-ТЕКСТИ ЛІЦЕНЗІЙ PYTHON-ПАКЕТІВ
+LICENCE TEXTS OF PYTHON PACKAGES
 ============================================================
 
 ### Python 3.15.0
@@ -2274,19 +2274,19 @@ POSSIBILITY OF SUCH DAMAGE.
 
 ### PySide6 6.12.0 (LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only)
 
-(текст ліцензії не постачається з пакетом; див. сторінку проєкту)
+(the package does not include its licence text; see the project page)
 
 ### PySide6_Addons 6.12.0 (LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only)
 
-(текст ліцензії не постачається з пакетом; див. сторінку проєкту)
+(the package does not include its licence text; see the project page)
 
 ### PySide6_Essentials 6.12.0 (LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only)
 
-(текст ліцензії не постачається з пакетом; див. сторінку проєкту)
+(the package does not include its licence text; see the project page)
 
 ### PySide6_Pdf 6.12.0.140 (LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only)
 
-(текст ліцензії не постачається з пакетом; див. сторінку проєкту)
+(the package does not include its licence text; see the project page)
 
 ### python-docx 1.2.0 (MIT)
 
@@ -3440,7 +3440,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 ### shiboken6 6.12.0 (LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only)
 
-(текст ліцензії не постачається з пакетом; див. сторінку проєкту)
+(the package does not include its licence text; see the project page)
 
 ### SQLAlchemy 2.1.8 (MIT)
 
@@ -4279,7 +4279,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-ПОВНІ ТЕКСТИ ЛІЦЕНЗІЙ
+FULL LICENCE TEXTS
 ============================================================
 
 ### APACHE-2.0

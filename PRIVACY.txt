@@ -1,0 +1,50 @@
+﻿FormaDesk - Privacy Policy
+Version of 23 December 2026
+
+This policy explains what happens to data in the FormaDesk program and on its website. "Author" means the author of FormaDesk, who publishes it at https://github.com/didukhroman21-web/scanforma-site. "Company" means the organisation that uses the program.
+
+1. SUMMARY
+- The Author does not receive the personal data entered or scanned in FormaDesk.
+- The program has no advertising, analytics or telemetry, and does not require an account with the Author.
+- Data stays on the Company's computers, on the Company's own server if it uses one, and in places chosen by the Company.
+- The Company is responsible for the personal data of its employees and candidates.
+
+2. WHAT DATA THE PROGRAM CAN PROCESS
+Depending on what the Company enters, this can include names, dates of birth, citizenship, PESEL, passport, visa and residence card data, addresses, telephone numbers, e-mail addresses, bank account numbers, study and employment details, photographs, document scans and finished documents. With a company server, it also includes user logins and a history of changes. The program also keeps a log of access to scans.
+
+3. WHERE DATA IS STORED AND WHAT IS ENCRYPTED
+3.1. Mode "this computer only": the main employee database is NOT encrypted by FormaDesk. It is a file in the Windows user's profile and is protected by Windows account permissions. Disk encryption is needed to protect it if the computer or disk is stolen.
+3.2. Company server mode: employee records kept on each user's computer are encrypted with Windows DPAPI. The main database on the server is NOT encrypted by FormaDesk.
+3.3. Internal copies of scans are encrypted with AES-256-GCM.
+3.4. Finished Word and PDF files, and scans saved in employee folders, are ordinary unencrypted files.
+3.5. Backup ZIP files are NOT encrypted as a whole and can contain readable personal data. They must be kept in an encrypted place.
+3.6. If the Company chooses a folder synchronised with OneDrive, Google Drive or a similar service, that provider will also store the files. The Company is responsible for this choice.
+
+4. INTERNET CONNECTIONS
+4.1. Text recognition runs on the computer. Scans are not sent to an online recognition service. The program can prepare an e-mail draft with attachments, but the user chooses the recipient and sends it in an e-mail program.
+4.2. The program connects to GitHub to check for and download a program update when the user asks for it.
+4.3. The program can check for and download public address, postal code and tax office directories from Statistics Poland (GUS), dane.gov.pl, GUGiK, the Polish Ministry of Finance, GeoNames and Ukrposhta.
+4.4. These services receive technical data such as the IP address, the time and the program name or version. The program does not send employee data to them. They process technical data under their own privacy policies.
+4.5. If the Company sets up its own server, employee data is sent to that server. The Author does not operate it and has no access to it.
+
+5. ROLES UNDER THE GDPR
+The Company is the controller of the employee data it processes in FormaDesk, or a processor if it acts for another organisation. The Author does not process this data for the Company. See sections 4 to 6 of the Terms of Use.
+
+6. RIGHTS OF EMPLOYEES AND CANDIDATES
+If your data was entered in FormaDesk, contact the Company that collected it. It decides on requests for access, correction, deletion, restriction, objection and data portability. The Author does not have your data and cannot find or delete it. You may also complain to a data protection authority. In Poland this is the President of the Personal Data Protection Office (UODO), https://uodo.gov.pl.
+
+7. HOW LONG DATA IS KEPT
+The Company sets the retention periods. FormaDesk does not delete all personal data automatically. Uninstalling the program does not delete its data. When a person is deleted, their document folder is moved to the Windows Recycle Bin. The Company must also empty the Recycle Bin and check exported files, e-mail drafts and backups.
+
+8. ERROR LOG AND SUPPORT
+8.1. If the program fails, it may write technical details to a file named crash.log on the computer. This file is not sent automatically. Check it for personal data before sharing it.
+8.2. If you post a message on the GitHub issues page, it is public, and the Author and GitHub process your account name and message in order to answer it. The legal basis is the legitimate interest in answering messages and fixing errors (Article 6(1)(f) of the GDPR). You can edit your message or ask for it to be removed. Do not include personal data of other people.
+
+9. WEBSITE
+9.1. The FormaDesk website does not use cookies, analytics, advertising or forms. Fonts are loaded from the website itself.
+9.2. The website is hosted on GitHub Pages and Render, and the installer is downloaded from GitHub Releases. These providers process technical logs such as IP address, time and browser type to operate and secure their services.
+9.3. GitHub privacy statement: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
+9.4. Render privacy policy: https://render.com/privacy
+
+10. CHANGES AND CONTACT
+The current version is published on the FormaDesk website and included with the program. Contact: https://github.com/didukhroman21-web/scanforma-site/issues. The page is public, so do not post personal data there.
