@@ -1,5 +1,5 @@
 // Посилання на інсталятор: одне місце для обох кнопок.
-const DOWNLOAD_URL = "https://github.com/didukhroman21-web/scanforma-site/releases/download/v1.0.5/FormaDesk_Setup_1.0.5.exe";
+const DOWNLOAD_URL = "https://github.com/didukhroman21-web/scanforma-site/releases/download/v1.0.6/FormaDesk_Setup_1.0.6.exe";
 if (DOWNLOAD_URL) for (const id of ["dl-hero", "dl-main"]) {
   document.getElementById(id).href = DOWNLOAD_URL;  // без нового вікна: файл просто починає скачуватись
 }
